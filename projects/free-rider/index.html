@@ -1,0 +1,182 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Free riding under group incentives | Po-Hsun Lai </title> <meta name="author" content="Po-Hsun Lai"> <meta name="description" content="Write-up · An online real-effort experiment (N = 201): does Best-Shot or Weakest-Link scoring change how hard people work?"> <meta name="keywords" content="network science, complex systems, computational social science, economics, physics"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tocbot@4.36.4/dist/tocbot.css" integrity="sha256-zTN0r+0OKaIv2xqeNNIYxNk0pWJ6+IqPGc1iDgVzWF0=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%95%B8%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://laipohsun.github.io/projects/free-rider/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Po-Hsun</span> Lai </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/">research </a> </li> <li class="nav-item active"> <a class="nav-link" href="/projects/">projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/repositories/">repositories </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="row"> <div class="col-sm-3"> <nav id="toc-sidebar" class="sticky-top toc toc-sidebar" aria-label="Table of contents" data-toc-collapse="expanded" data-toc-collapse-depth=""></nav> </div> <div class="col-sm-9"> <div class="post"> <header class="post-header"> <h1 class="post-title">Free riding under group incentives</h1> <p class="post-description">Write-up · An online real-effort experiment (N = 201): does Best-Shot or Weakest-Link scoring change how hard people work?</p> </header> <article> <p> <a class="btn btn-sm z-depth-0" role="button" href="https://github.com/LaipoHsun/Free-Rider-Project/blob/main/Free_Rider_Behavior.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Full report (PDF)</a> <a class="btn btn-sm z-depth-0" role="button" href="https://github.com/LaipoHsun/Free-Rider-Project" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a> </p> <p>Course project for <em>ECON 5234, Introduction to Experimental Economics I</em> (NTU, 2026; A+), as a team project. I led the experimental implementation in Qualtrics, recruitment on Prolific, the data pipeline and the analysis.</p> <h2 id="question">Question</h2> <p>People tend to put in less effort when they work in a group than when they work alone (“social loafing”). Does the way a group’s performance is scored change that? Earlier experiments compared scoring rules mostly in <strong>public goods games</strong>, where subjects contribute money. We asked the same question with a <strong>real-effort task</strong>, where subjects contribute work.</p> <p>Following Sheremeta (2011), we compared two rules:</p> <ul> <li> <strong>Best-Shot (Max group):</strong> everyone in the group is paid according to the <strong>highest</strong> score in the group. Prediction: a polarised, bimodal distribution of effort, since some try hard and others free ride.</li> <li> <strong>Weakest-Link (Min group):</strong> everyone is paid according to the <strong>lowest</strong> score. Prediction: a concentrated, unimodal distribution, since everyone has to pull their weight.</li> </ul> <h2 id="design">Design</h2> <ul> <li> <strong>Task:</strong> 90 seconds to type binary digit strings shown on screen, starting at 4 digits and growing to 18. Each correct answer earns one point.</li> <li> <strong>Treatment:</strong> subjects were randomly assigned to the Max or Min rule, then grouped at random into groups of five after the experiment.</li> <li> <strong>Pay:</strong> £0.30 for completing, plus £0.10 × the group’s highest (Max) or lowest (Min) score as a bonus for every member.</li> <li> <strong>Sample:</strong> 201 subjects recruited on Prolific completed the main task, after a pilot session.</li> <li> <strong>Analysis:</strong> balance tests, OLS with and without controls, manipulation checks, quantile regressions, a Levene test for differences in spread (the hypothesis is about the shape of the distribution, not only the mean), distribution fits and a Monte Carlo power analysis.</li> </ul> <h2 id="results">Results</h2> <p>The two treatments produced almost identical score distributions.</p> <div class="row justify-content-sm-center"> <div class="col-sm-10 mt-3 mt-md-0"> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/projects/free-rider/group_comparison-480.webp 480w,/assets/img/projects/free-rider/group_comparison-800.webp 800w,/assets/img/projects/free-rider/group_comparison-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/projects/free-rider/group_comparison.png" class="img-fluid rounded z-depth-1" width="100%" height="auto" title="score distributions" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> </div> <div class="caption">Scores in the Min (blue) and Max (red) groups: mirrored histograms (top) and overlapping densities (bottom).</div> <ul> <li>Neither the baseline regression nor the model with education fixed effects (the only covariate that was imbalanced, p ≈ 0.012) shows a significant treatment effect, and the quantile regressions find none at any part of the distribution.</li> <li>Neither distribution shows the bimodality predicted for Best-Shot.</li> <li>The manipulation checks show that subjects did not perceive the scoring rule as salient.</li> </ul> <p><strong>Power.</strong> The effect size is small (Cohen’s <em>d</em> ≈ 0.14), and with this sample the study had only about 20% power to detect it. About <strong>766 subjects per group</strong> would be needed for 80% power.</p> <div class="row justify-content-sm-center"> <div class="col-sm-7 mt-3 mt-md-0"> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/projects/free-rider/power-480.webp 480w,/assets/img/projects/free-rider/power-800.webp 800w,/assets/img/projects/free-rider/power-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/projects/free-rider/power.png" class="img-fluid rounded z-depth-1" width="100%" height="auto" title="power analysis" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> </div> <div class="caption">Simulated power against total sample size, assuming normal or chi-square score distributions.</div> <h2 id="why-no-effect">Why no effect?</h2> <p>We think two features of the design explain the null result. The experiment was <strong>one-shot</strong>, so subjects never learned how their teammates performed and had no reason to adjust. And in a <strong>real-effort task</strong>, attention goes to doing the task rather than to strategy, so the scoring rule may simply not register. A repeated design with feedback between rounds would be the natural next step.</p> <p><strong>Tools:</strong> Qualtrics, Prolific, Python (pandas, statsmodels, SciPy).</p> </article> </div> </div> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Po-Hsun Lai. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Last updated: December 14, 2026. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script defer src="https://cdn.jsdelivr.net/npm/tocbot@4.36.4/dist/tocbot.min.js" integrity="sha256-lo/r+jQ81wWrxdIiiiEEd538z4+dTJTt+leOuAS7GCw=" crossorigin="anonymous"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "about",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-research",
+          title: "research",
+          description: "Papers and ongoing work, grouped by field. Course and side projects are on the projects page.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-projects",
+          title: "projects",
+          description: "Grouped by field. Paper = main figure and abstract; Interactive = a website you can try; Write-up = the full study on one page; Short = what I did and the key figures.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
+        },{id: "nav-repositories",
+          title: "repositories",
+          description: "My GitHub profile and public repositories.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/repositories/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Last updated December 2026.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "news-received-the-best-summer-research-award-at-the-institute-of-atomic-and-molecular-sciences-academia-sinica-for-my-work-on-superconducting-phase-transitions-in-bscco-weak-links",
+          title: 'Received the Best Summer Research Award at the Institute of Atomic and Molecular...',
+          description: "",
+          section: "News",},{id: "news-received-the-i-sian-excellent-paper-award-at-national-taiwan-university-for-the-best-student-paper-in-the-i-sian-lecture-series",
+          title: 'Received the I Sian Excellent Paper Award at National Taiwan University for the...',
+          description: "",
+          section: "News",},{id: "news-joined-the-social-network-study-lab-at-ntu-as-a-research-assistant-working-on-survey-weighting-for-the-ntu-web-survey-and-a-taiwan-economics-collaboration-database",
+          title: 'Joined the Social Network Study Lab at NTU as a research assistant, working...',
+          description: "",
+          section: "News",},{id: "news-teaching-assistant-for-introduction-to-microeconomics-at-the-ntu-department-of-economics-fall-2026",
+          title: 'Teaching assistant for Introduction to Microeconomics at the NTU Department of Economics (Fall...',
+          description: "",
+          section: "News",},{id: "news-my-paper-finite-size-corrected-synchronization-in-a-city-scale-bus-network-crossover-not-criticality-was-accepted-to-the-netmob-2026-data-challenge",
+          title: 'My paper Finite-size-corrected synchronization in a city-scale bus network: crossover, not criticality was...',
+          description: "",
+          section: "News",},{id: "projects-transitions-in-a-bscco-superconducting-weak-link",
+          title: 'Transitions in a BSCCO superconducting weak link',
+          description: "Short · Threshold-free detection of a BKT transition and a dynamical crossover in one Bi-2212 device. Best Summer Research Award.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/bscco-weak-link/";
+            },},{id: "projects-group-sorting-in-a-coevolving-model-of-drug-use",
+          title: 'Group sorting in a coevolving model of drug use',
+          description: "Paper · Manuscript under submission. With Hsuan-Wei Lee.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/coevolving-drug-use/";
+            },},{id: "projects-free-riding-under-group-incentives",
+          title: 'Free riding under group incentives',
+          description: "Write-up · An online real-effort experiment (N = 201): does Best-Shot or Weakest-Link scoring change how hard people work?",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/free-rider/";
+            },},{id: "projects-coherent-structures-in-mhd-turbulence",
+          title: 'Coherent structures in MHD turbulence',
+          description: "Short · 3D magnetohydrodynamic simulations on an HPC cluster, with a Python tool that finds coherent structures in density fields.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/mhd-turbulence/";
+            },},{id: "projects-synchronization-in-a-city-scale-bus-network",
+          title: 'Synchronization in a city-scale bus network',
+          description: "Paper · NetMob 2026 Data Challenge. 13.9M GPS fixes from 20 bus routes in Niterói: a finite-size-sensitive crossover, not criticality.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/netmob-bus-synchronization/";
+            },},{id: "projects-network-online-lab",
+          title: 'Network Online Lab',
+          description: "Interactive · Nine hands-on chapters that teach network science through NTU campus life and animated characters.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/network-online-lab/";
+            },},{id: "projects-ntu-transfers-double-majors-and-minors",
+          title: 'NTU transfers, double majors and minors',
+          description: "Interactive · A directed network of 2,320 applications between NTU departments: where students come from and where they go.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ntu-double-major-flows/";
+            },},{id: "projects-polite-address-and-trust",
+          title: 'Polite address and trust',
+          description: "Short · A cross-site trust-game pilot (N = 74): a formal form of address feels more formal, but not more respectful.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/polite-address-trust/";
+            },},{id: "projects-does-the-tone-of-a-reminder-change-effort",
+          title: 'Does the tone of a reminder change effort?',
+          description: "Short · A pilot real-effort experiment comparing harsh, neutral and warm reminders, from Qualtrics to Stata and Python.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/real-effort-nudging/";
+            },},{id: "projects-self-organised-criticality",
+          title: 'Self-organised criticality',
+          description: "Write-up · One mechanism in three costumes: sandpile avalanches, production-network cascades and punctuated evolution.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/self-organised-criticality/";
+            },},{id: "projects-statistical-models-of-social-networks",
+          title: 'Statistical models of social networks',
+          description: "Short · Four analyses with spatial peer-effect models, ERGMs, latent-space models and SAOMs, revised after the course.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/social-network-analysis/";
+            },},{id: "projects-weighting-a-non-probability-online-panel",
+          title: 'Weighting a non-probability online panel',
+          description: "Write-up · PAPP-BART weights bring a 17-wave online panel in line with Taiwan&#39;s TEDS survey, cutting party-ID error by 62%.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/survey-weighting/";
+            },},{id: "projects-taiwan-economics-collaboration-map",
+          title: 'Taiwan economics collaboration map',
+          description: "Interactive · Who writes papers and shares grants with whom among Taiwan&#39;s 520 economists, 2015–2026.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/taiwan-economics-collaboration/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%62%31%31%32%30%32%30%32%35@%6E%74%75.%65%64%75.%74%77", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/LaipoHsun", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/Po-Hsun_Lai_CV.pdf", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>
