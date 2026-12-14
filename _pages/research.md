@@ -47,7 +47,7 @@ nav_order: 1
         {% endfor %}
       </div>
       {% endif %}
-      {% if p.abstract %}<div class="rs-abstract"><strong>Abstract.</strong> {{ p.abstract | markdownify | remove: '<p>' | remove: '</p>' }}</div>{% endif %}
+      {% if p.abstract %}<div class="rs-abstract"><strong>Abstract.</strong> {{ p.abstract }}</div>{% endif %}
     </div>
   </div>
 {% endfor %}

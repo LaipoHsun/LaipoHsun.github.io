@@ -13,7 +13,7 @@
         Bus bunching motivates a synchronization description, but field measurements must separate collective dynamics from
         properties of the observable. In 13,850,467 GPS fixes and 6,790,681 tickets from 20 routes in Niterói, the conventional
         circular order parameter has a fleet-size-dependent baseline. Mapping open-route position to circular phase also makes
-        boundary occupancy part of measured coherence. After same-*N* correction, excess order remains positively associated with a
+        boundary occupancy part of measured coherence. After same-<em>N</em> correction, excess order remains positively associated with a
         realized load proxy, with a descriptive slope change near 136 boardings per active bus. No interior susceptibility peak is
         found, and free-exponent finite-size collapse is not identified. More than half of representative bus-hours lie in the outer
         route deciles, while terminal and interior corrected order have opposite signs. The evidence supports a
