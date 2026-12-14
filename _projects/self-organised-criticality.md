@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Self-organised criticality
-description: "Write-up · One mechanism in three costumes: sandpile avalanches, production-network cascades and punctuated evolution."
+description: "Write-up: the same threshold dynamics simulated as sandpile avalanches, production-network cascades and Bak–Sneppen evolution."
 img: assets/img/projects/soc/fig2_avalanche_dist.png
 importance: 1
 category: physics
@@ -10,9 +10,9 @@ toc:
   sidebar: left
 ---
 
-<p>
-  <a class="btn btn-sm z-depth-0" role="button" href="{{ '/assets/pdf/projects/soc_term_paper.pdf' | relative_url }}" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Read the report (PDF)</a>
-  <a class="btn btn-sm z-depth-0" role="button" href="https://github.com/LaipoHsun/Self-Organised-Criticality" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+<p class="action-row">
+  <a class="btn btn-primary" role="button" href="{{ '/assets/pdf/projects/soc_term_paper.pdf' | relative_url }}" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Read the report (PDF)</a>
+  <a class="btn" role="button" href="https://github.com/LaipoHsun/Self-Organised-Criticality" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
 </p>
 
 Term paper for the graduate course _Introduction to Nonlinear Dynamics_ (NTU, A+), written with Pin-Ruei Huang. I wrote the sections on
@@ -26,15 +26,15 @@ are straight lines, with no typical size. Ordinary critical phenomena only produ
 exactly to a critical point. **Self-organised criticality** (SOC), introduced by Bak, Tang and Wiesenfeld in 1987, proposes a different
 route: a system that is driven slowly and relaxes quickly can settle into a critical, scale-free state _on its own_, with no tuning.
 
-This project takes that one mechanism and shows it in three settings (physics, economics and evolution), checking the same signatures in
-each: a stationary state reached without tuning, avalanches spanning many orders of magnitude, finite-size scaling collapse, heavy-tailed
-aggregate fluctuations, and long calm periods broken by sudden bursts.
+We simulate this mechanism in three settings: physics, economics and evolution. In each we check the same signatures: a stationary state
+reached without tuning, avalanches spanning several orders of magnitude, finite-size scaling collapse, heavy-tailed aggregate
+fluctuations, and long calm periods broken by sudden bursts.
 
 ## 1. Physics: the Bak–Tang–Wiesenfeld sandpile
 
-Grains are dropped one at a time on a grid. When a site holds four or more grains it topples, passing one grain to each neighbour, which
-can make the neighbours topple in turn. Grains fall off the open edges. Each drop triggers an **avalanche** whose size, area and duration
-I record.
+Grains are dropped one at a time on a grid. A site holding four or more grains topples and passes one grain to each neighbour, and the
+neighbours may topple in turn. Grains fall off the open edges. Each drop triggers an **avalanche**, and I record its size, area and
+duration.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-10 mt-3 mt-md-0">
@@ -43,9 +43,9 @@ I record.
 </div>
 <div class="caption">The BTW model: slow drive on a grid with open boundaries, the toppling rule, and the separation of time scales between driving and relaxation.</div>
 
-Without any tuning, the mean height settles at ⟨z⟩ ≈ 2.1, and avalanche size, area and duration all follow power laws over about two
-decades, with exponents τ ≈ 1.06–1.09. Rescaling by system size collapses the distributions for _L_ = 16, 32 and 64 onto one curve
-(τ ≈ 1.2, _D_ ≈ 2.75), which is the signature of a genuinely critical state rather than a coincidental straight line.
+Without tuning, the mean height settles at ⟨z⟩ ≈ 2.1. Avalanche size, area and duration follow power laws over about two decades, with
+exponents τ ≈ 1.06–1.09. Rescaling by system size collapses the distributions for _L_ = 16, 32 and 64 onto one curve (τ ≈ 1.2,
+_D_ ≈ 2.75). The collapse is consistent with a critical state; a straight line on one system size alone would not show this.
 
 <div class="row">
   <div class="col-sm-6 mt-3 mt-md-0">
@@ -59,8 +59,8 @@ decades, with exponents τ ≈ 1.06–1.09. Rescaling by system size collapses t
 
 ## 2. Economics: cascades in a production network
 
-The same toppling rule, made directed, becomes a layered production network (after Bak, Chen, Scheinkman and Woodford). Final demand
-arrives at the top; a producer who runs out of stock orders from two suppliers below and produces two units, so a single demand shock can
+Made directed, the same toppling rule becomes a layered production network (after Bak, Chen, Scheinkman and Woodford). Final demand
+arrives at the top. A producer that runs out of stock orders from its two suppliers below and produces two units, so one demand shock can
 cascade down the supply chain.
 
 <div class="row justify-content-sm-center">
@@ -71,8 +71,9 @@ cascade down the supply chain.
 <div class="caption">The directed production network and the producer rule: orders flow down, goods flow up.</div>
 
 A single shock produces cascades with an exponent near −1.25 (theory: −4/3). Summed into weekly output, the SOC economy shows rare large
-crashes on a calm background, and its fluctuations have a heavy, Lévy-like tail far above a Gaussian control economy. In this model,
-**large downturns are generated by the economy itself** rather than by large outside shocks.
+crashes on a calm background. Its fluctuations have a heavy, Lévy-like tail that lies above the tail of an equilibrium economy with
+Gaussian fluctuations (right panel below). In this model, **large downturns come from the economy's own dynamics** rather than from large
+outside shocks.
 
 <div class="row">
   <div class="col-sm-6 mt-3 mt-md-0">
@@ -86,9 +87,9 @@ crashes on a calm background, and its fluctuations have a heavy, Lévy-like tail
 
 ## 3. Evolution: the Bak–Sneppen model
 
-Species sit on a ring, each with a fitness. At every step the least-fit species and its two neighbours get new random fitnesses. Without
-tuning, fitnesses self-organise above a threshold f<sub>c</sub> ≈ 0.667, and activity arrives in power-law avalanches: long periods of
-stasis broken by bursts of change, as in punctuated equilibrium.
+Species sit on a ring, each with a fitness. At every step the least-fit species and its two neighbours receive new random fitnesses.
+Without tuning, fitnesses self-organise above a threshold f<sub>c</sub> ≈ 0.667. Activity arrives in power-law avalanches, with long
+periods of stasis broken by bursts of change, as in punctuated equilibrium.
 
 <div class="row">
   <div class="col-sm-6 mt-3 mt-md-0">
@@ -109,6 +110,6 @@ maximum-likelihood estimates, and with two decades of scaling they support "cons
 
 ## Read the paper
 
-<object data="{{ '/assets/pdf/projects/soc_term_paper.pdf' | relative_url }}" type="application/pdf" width="100%" style="height: 85vh; border: 1px solid var(--global-divider-color);">
+<object class="pdf-reader" data="{{ '/assets/pdf/projects/soc_term_paper.pdf' | relative_url }}" type="application/pdf" width="100%">
   <p>Your browser cannot display the PDF here. <a href="{{ '/assets/pdf/projects/soc_term_paper.pdf' | relative_url }}">Download the paper</a> instead.</p>
 </object>

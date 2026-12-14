@@ -2,7 +2,7 @@
 layout: page
 permalink: /research/
 title: research
-description: Publications, working papers and work in progress. Click PDF to read a paper.
+description: Publications, working papers and work in progress. Each paper opens as a PDF.
 nav: true
 nav_order: 1
 ---
@@ -10,16 +10,13 @@ nav_order: 1
 <!-- _pages/research.md: the entries live in _data/research.yml -->
 
 <style>
-  .rs-entry { display: flex; gap: 1.5rem; align-items: flex-start; padding: 1.25rem 0; border-bottom: 1px solid var(--global-divider-color); }
-  .rs-entry:last-child { border-bottom: none; }
+  .rs-entry { display: flex; gap: 1.5rem; align-items: flex-start; padding: 1.5rem 0; }
   .rs-fig { flex: 0 0 36%; max-width: 36%; }
-  .rs-fig img { width: 100%; border-radius: 4px; background: #fff; }
+  .rs-fig img { width: 100%; display: block; }
   .rs-body { flex: 1; min-width: 0; }
-  .rs-title { font-weight: 600; font-size: 1.05rem; line-height: 1.35; margin-bottom: 0.3rem; }
-  .rs-meta { font-size: 0.9rem; margin-bottom: 0.15rem; }
-  .rs-venue { font-size: 0.9rem; font-style: italic; opacity: 0.8; margin-bottom: 0.5rem; }
-  .rs-links a { margin: 0 0.4rem 0.4rem 0; }
-  .rs-abstract { font-size: 0.9rem; text-align: justify; margin-top: 0.4rem; }
+  .rs-title { margin-bottom: 0.35rem; }
+  .rs-meta { margin-bottom: 0.15rem; }
+  .rs-abstract { margin-top: 0.25rem; }
   @media (max-width: 768px) { .rs-entry { flex-direction: column; } .rs-fig { max-width: 100%; flex-basis: auto; } }
 </style>
 
@@ -43,7 +40,7 @@ nav_order: 1
       <div class="rs-links">
         {% for l in p.links %}
         {% if l.url contains '://' %}{% assign href = l.url %}{% else %}{% assign href = l.url | relative_url %}{% endif %}
-        <a class="btn btn-sm z-depth-0" role="button" href="{{ href }}" target="_blank" rel="noopener"><i class="{{ l.icon }}"></i> {{ l.label }}</a>
+        <a class="btn{% if forloop.first %} btn-primary{% endif %}" role="button" href="{{ href }}" target="_blank" rel="noopener"><i class="{{ l.icon }}"></i> {{ l.label }}</a>
         {% endfor %}
       </div>
       {% endif %}

@@ -1,19 +1,19 @@
 ---
 layout: page
 title: Does the tone of a reminder change effort?
-description: "Short · A pilot real-effort experiment comparing harsh, neutral and warm reminders, from Qualtrics to Stata and Python."
+description: "Short: a pilot real-effort experiment (N = 92) comparing harsh, neutral and warm reminders."
 img: assets/img/projects/real-effort/manipulation.png
 importance: 2
 category: experimental economics
 github: https://github.com/LaipoHsun/Real-Effort-Game-Analysis
 ---
 
-<p>
-  <a class="btn btn-sm z-depth-0" role="button" href="https://github.com/LaipoHsun/Real-Effort-Game-Analysis/blob/main/real-effort_nudging.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Summary slide (PDF)</a>
-  <a class="btn btn-sm z-depth-0" role="button" href="https://github.com/LaipoHsun/Real-Effort-Game-Analysis" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+<p class="action-row">
+  <a class="btn btn-primary" role="button" href="https://github.com/LaipoHsun/Real-Effort-Game-Analysis/blob/main/real-effort_nudging.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Summary slide (PDF)</a>
+  <a class="btn" role="button" href="https://github.com/LaipoHsun/Real-Effort-Game-Analysis" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
 </p>
 
-A practice project for running an economics experiment end to end: design in Qualtrics, recruitment, cleaning and analysis.
+A practice project in which I ran an economics experiment from start to finish: design in Qualtrics, recruitment, cleaning and analysis.
 
 **Question.** Much work is repetitive and dull. Can the tone of a reminder raise performance cheaply?
 
@@ -21,12 +21,14 @@ A practice project for running an economics experiment end to end: design in Qua
 their randomly assigned group: **harsh** (H: "careless and irresponsible"), **neutral** (N: "recorded as incorrect") or **warm**
 (W: "perform at your best"). The outcome is the total score. The pilot had 92 subjects.
 
-**What I did.** I cleaned and scored the raw Qualtrics export in Stata, ran descriptive statistics, manipulation checks, ANOVA with
-pairwise comparisons and regressions with controls, and used Python for the figures and an analytic and Monte Carlo power analysis.
+**What I did.** I cleaned and scored the raw Qualtrics export in Stata. In Stata I also ran descriptive statistics, manipulation checks,
+ANOVA with pairwise comparisons, and regressions with controls. The figures and the power analysis (analytic and Monte Carlo) are in
+Python.
 
-**Result.** The manipulation worked: the harsh reminder was rated more threatening, guilt-inducing and pressuring, and the warm one more
-encouraging. The overall ANOVA was marginal (F = 2.86, p = 0.063), but the warm group scored about one point more than the neutral group
-(p = 0.009). With a pilot this small, the result guides the sample size for a main study rather than settling the question.
+**Result.** The manipulation checks moved in the intended direction. Subjects rated the harsh reminder as more threatening,
+guilt-inducing and pressuring, and the warm reminder as more encouraging. The overall ANOVA was marginal (F = 2.86, p = 0.063). The warm
+group scored about one point more than the neutral group (p = 0.009). With 92 subjects, the pilot informs the sample size of a main study;
+it does not settle the question.
 
 <div class="row">
   <div class="col-sm-5 mt-3 mt-md-0">

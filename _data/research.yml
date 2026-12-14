@@ -13,7 +13,7 @@
         Bus bunching motivates a synchronization description, but field measurements must separate collective dynamics from
         properties of the observable. In 13,850,467 GPS fixes and 6,790,681 tickets from 20 routes in Niterói, the conventional
         circular order parameter has a fleet-size-dependent baseline. Mapping open-route position to circular phase also makes
-        boundary occupancy part of measured coherence. After same-<em>N</em> correction, excess order remains positively associated with a
+        boundary occupancy part of measured coherence. After same-$N$ correction, excess order remains positively associated with a
         realized load proxy, with a descriptive slope change near 136 boardings per active bus. No interior susceptibility peak is
         found, and free-exponent finite-size collapse is not identified. More than half of representative bus-hours lie in the outer
         route deciles, while terminal and interior corrected order have opposite signs. The evidence supports a
@@ -26,7 +26,9 @@
 
 - section: Working Papers
   papers:
-    - title: "Dynamical crossover at T* ≃ 0.55 T<sub>BKT</sub> in an hBN-encapsulated Bi<sub>2</sub>Sr<sub>2</sub>CaCu<sub>2</sub>O<sub>8+δ</sub> weak link, consistent with self-heating-limited switching"
+    - title: >-
+        Dynamical crossover at $T^* \simeq 0.55\,T_{\mathrm{BKT}}$ in an hBN-encapsulated $\mathrm{Bi_2Sr_2CaCu_2O_{8+\delta}}$
+        weak link, consistent with self-heating-limited switching
       authors: "<strong>Po-Hsun Lai</strong> and Wei-Hua Wang"
       venue: "Working paper, October 2026. Institute of Atomic and Molecular Sciences, Academia Sinica."
       image: assets/img/projects/bscco/fig4_concordance.png
@@ -34,25 +36,25 @@
         - { label: "PDF", url: "/assets/pdf/papers/bscco_dynamical_crossover.pdf", icon: "fa-solid fa-file-pdf" }
         - { label: "Code", url: "https://github.com/LaipoHsun/BSCCO-superconducting-2D-material-analysis-", icon: "fa-brands fa-github" }
       abstract: >-
-        We analyze the zero-field current-driven transport of a single hBN-encapsulated exfoliated Bi<sub>2</sub>Sr<sub>2</sub>CaCu<sub>2</sub>O<sub>8+δ</sub>
-        (Bi-2212) weak link at 27 temperatures between 2 and 110 K. Resistance–temperature curves at four bias currents
-        (0.316–10 µA) collapse onto a Halperin–Nelson tail giving T<sub>BKT</sub> = 86.7 K, with a fit-window systematic of ±0.3 K and
-        a bias spread of ±0.2 K. Three independently constructed observables (the supercurrent collapse rate |dI<sub>c</sub>/dT|, the
-        switching–retrapping hysteresis 1 − I<sub>r</sub>/I<sub>c</sub>, and the supercurrent nonreciprocity |η|) peak at 45–50 K. A joint
-        bootstrap over repeated sweeps reproduces each peak location in every resample, so the three maxima coincide within one
-        step of the 5-K temperature grid and define a crossover at T* = 45–50 K, i.e. T*/T<sub>BKT</sub> ≃ 0.55. The hysteresis minimum
-        I<sub>r</sub>/I<sub>c</sub> = 0.74 at 50 K is stable in position for voltage criteria spanning 0.3–2 mV, and a
-        polarity-symmetric/antisymmetric decomposition, validated on synthetic data, recovers its intrinsic component without bias
-        while bounding inter-sweep thermal drift at ≲0.3 K. Principal-component analysis of threshold-free I–V lineshape descriptors
-        places all temperatures on a one-dimensional manifold whose leading coordinate reorganizes over the same intermediate range;
-        a leave-one-descriptor-out audit shows, however, that a single change point of this coordinate moves between 27.5 and 77.5 K,
-        so we do not use it to locate T*. An effective thermal conductance G ∼ 0.01–0.13 µW/K extracted from the measured retrapping
-        points, inserted into a hot-spot power-balance model, reproduces the non-monotonic I<sub>r</sub>/I<sub>c</sub>(T) as an
-        in-sample consistency check, whereas a capacitive (RCSJ) origin would require an unphysical junction capacitance of
-        ∼0.04 aF. The observations are consistent with self-heating-limited (hot-spot) switching crossing over to overdamped flux
-        flow at T*. We present the analysis (concordance of independently constructed observables, each audited against the
-        analysis choices behind it) as a protocol for the single-device limit common to air-sensitive two-dimensional
-        superconductors.
+        We analyze the zero-field current-driven transport of a single hBN-encapsulated exfoliated
+        $\mathrm{Bi_2Sr_2CaCu_2O_{8+\delta}}$ (Bi-2212) weak link at 27 temperatures between 2 and 110 K. Resistance–temperature
+        curves at four bias currents (0.316–10 µA) collapse onto a Halperin–Nelson tail giving $T_{\mathrm{BKT}} = 86.7$ K, with a
+        fit-window systematic of ±0.3 K and a bias spread of ±0.2 K. Three independently constructed observables—the supercurrent
+        collapse rate $|dI_c/dT|$, the switching–retrapping hysteresis $1 - I_r/I_c$, and the supercurrent nonreciprocity
+        $|\eta|$—peak at 45–50 K. A joint bootstrap over repeated sweeps reproduces each peak location in every resample, so the
+        three maxima coincide within one step of the 5-K temperature grid and define a crossover at $T^* = 45$–$50$ K, i.e.
+        $T^*/T_{\mathrm{BKT}} \simeq 0.55$. The hysteresis minimum $I_r/I_c = 0.74$ at 50 K is stable in position for voltage
+        criteria spanning 0.3–2 mV, and a polarity-symmetric/antisymmetric decomposition—validated on synthetic data—recovers its
+        intrinsic component without bias while bounding inter-sweep thermal drift at $\lesssim 0.3$ K. Principal-component analysis
+        of threshold-free $I$–$V$ lineshape descriptors places all temperatures on a one-dimensional manifold whose leading
+        coordinate reorganizes over the same intermediate range; a leave-one-descriptor-out audit shows, however, that a single
+        change point of this coordinate moves between 27.5 and 77.5 K, so we do not use it to locate $T^*$. An effective thermal
+        conductance $G \sim 0.01$–$0.13\ \mu\mathrm{W/K}$ extracted from the measured retrapping points, inserted into a hot-spot
+        power-balance model, reproduces the non-monotonic $I_r/I_c(T)$ as an in-sample consistency check, whereas a capacitive
+        (RCSJ) origin would require an unphysical junction capacitance of $\sim 0.04$ aF. The observations are consistent with
+        self-heating-limited (hot-spot) switching crossing over to overdamped flux flow at $T^*$. We present the
+        analysis—concordance of independently constructed observables, each audited against the analysis choices behind it—as a
+        protocol for the single-device limit common to air-sensitive two-dimensional superconductors.
 
     - title: "Free rider behavior in group working"
       authors: "<strong>Po-Hsun Lai</strong>, Sheng-Yen Huang, Yu-Chieh Li, Hui-Yu Huang, Chuan-Chi Hsu and Hung-Yi Tsai"
@@ -63,14 +65,15 @@
         - { label: "PDF (English)", url: "https://github.com/LaipoHsun/Free-Rider-Project/blob/main/Free_Rider_Behavior.pdf", icon: "fa-solid fa-file-pdf" }
         - { label: "Code", url: "https://github.com/LaipoHsun/Free-Rider-Project", icon: "fa-brands fa-github" }
       abstract: >-
-        People tend to exert less effort in groups than alone. We test whether the rule that scores a group changes this, using a
-        one-shot online real-effort experiment (N = 201, Prolific) in which subjects type binary strings for 90 seconds. Under
-        Best-Shot scoring every member is paid by the group's highest score; under Weakest-Link scoring, by its lowest. Contrary to
-        the polarised and concentrated effort distributions predicted by the public-goods literature, the two treatments produce
-        almost identical score distributions, with no significant difference in OLS, quantile regressions or manipulation checks
-        (Cohen's d ≈ 0.14; about 766 subjects per group would be needed for 80% power). We attribute the null result to the one-shot
-        design, which leaves no room to learn about teammates, and to the real-effort task, which focuses attention on execution
-        rather than strategy, and suggest repeated games with feedback.
+        People tend to exert less effort in groups than alone. We test whether the rule used to score a group changes this, in a
+        one-shot online real-effort experiment (N = 201, recruited on Prolific) in which subjects type binary strings for 90 seconds.
+        Under Best-Shot scoring every member is paid according to the group's highest score; under Weakest-Link scoring, according to
+        its lowest. The public-goods literature predicts a polarised effort distribution under Best-Shot and a concentrated one under
+        Weakest-Link. Instead, the two treatments produce almost identical score distributions. OLS, quantile regressions and
+        manipulation checks show no significant difference (Cohen's d ≈ 0.14); about 766 subjects per group would be needed for 80%
+        power. We attribute the null result to two features of the design. The one-shot format leaves no room to learn about
+        teammates, and the real-effort task directs attention to execution rather than strategy. A repeated game with feedback
+        between rounds is the natural next step.
 
     - title: "Weighting a non-probability online panel with PAPP-BART"
       authors: "<strong>Po-Hsun Lai</strong>"
@@ -99,8 +102,8 @@
         - { label: "Interactive map", url: "/network-online-map/#taiwan-economics-collaboration-map", icon: "fa-solid fa-map" }
         - { label: "Code", url: "https://github.com/LaipoHsun/taiwan-economics-collaboration", icon: "fa-brands fa-github" }
       abstract: >-
-        Who works with whom in Taiwan's economics research community, and how do those connections spread across institutions? We
-        link 520 economists at 27 institutions to 5,375 NSTC grant records and 12,683 publications (2015–2026) from the Ministry of
-        Education, NSTC, department pages and OpenAlex, and disambiguate every author of 5,092 papers, adding 3,657 external
-        co-authors at 634 geocoded institutions. From these records we build co-authorship (9,679 pairs) and shared-grant networks
-        and study how collaboration is concentrated, how it crosses institutions, and how it relates to funding and output.
+        Who collaborates with whom in Taiwan's economics research community, and how do these ties cross institutions? We link 520
+        economists at 27 institutions to 5,375 NSTC grant records and 12,683 publications (2015–2026), drawn from the Ministry of
+        Education, NSTC, department pages and OpenAlex. Disambiguating every author of 5,092 papers adds 3,657 external co-authors at
+        634 geocoded institutions. From these records we build a co-authorship network (9,679 pairs) and a shared-grant network, and
+        we examine how concentrated collaboration is, how it crosses institutions, and how it relates to funding and output.
