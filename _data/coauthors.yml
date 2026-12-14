@@ -1,0 +1,5 @@
+# Map co-author last names to their websites, e.g.
+# "lee":
+#   - firstname: ["Hsuan-Wei", "H.-W."]
+#     url: https://example.com
+{}
