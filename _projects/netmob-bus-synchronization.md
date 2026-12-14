@@ -1,8 +1,8 @@
 ---
 layout: page
 title: Synchronization in a city-scale bus network
-description: "Paper · NetMob 2026 Data Challenge. A finite-size-corrected Kuramoto analysis of 13.9M bus GPS fixes: crossover, not criticality."
-# img: assets/img/projects/netmob/main.png   # uncomment once the main figure is added
+description: "Paper · NetMob 2026 Data Challenge. 13.9M GPS fixes from 20 bus routes in Niterói: a finite-size-sensitive crossover, not criticality."
+img: assets/img/projects/netmob/main.png
 importance: 1
 category: network
 ---
@@ -10,23 +10,22 @@ category: network
 **Finite-size-corrected synchronization in a city-scale bus network: crossover, not criticality**<br>
 Po-Hsun Lai (sole author) · _NetMob 2026 Data Challenge_, accepted (October 2026); originally selected for an oral presentation.
 
-{% comment %}
-Main figure: put the file at assets/img/projects/netmob/main.png, then remove this comment block's markers.
 <div class="row justify-content-sm-center">
-  <div class="col-sm-11 mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/projects/netmob/main.png" title="main figure" class="img-fluid rounded z-depth-1" %}
+  <div class="col-sm-9 mt-3 mt-md-0">
+    {% include figure.liquid loading="eager" path="assets/img/projects/netmob/main.png" title="excess order against load" class="img-fluid rounded z-depth-1" %}
   </div>
 </div>
-<div class="caption">Caption of the main figure.</div>
-{% endcomment %}
+<div class="caption">Same-<em>N</em>-adjusted excess order against realized route-hour boardings per active bus, with 95% confidence intervals. A piecewise fit (best by AIC) changes slope near 136 boardings per active bus.</div>
 
 ### Abstract
 
-We turn 13.9 million GPS fixes and 6.8 million ticket records from a city bus network into an oscillator representation, using route
-geometry and phase coordinates, to study collective mobility dynamics. Measured naively, buses look more "synchronized" at weekends than on
-weekdays. We build a same-_N_ null for the Kuramoto order parameter and validate it against Kluyver's exact random-walk distribution.
-Once the finite-size correction is applied, the apparent weekend synchronization contrast reverses: the network shows a crossover rather
-than a critical transition.
+Bus bunching motivates a synchronization description, but field measurements must separate collective dynamics from properties of the
+observable. In 13,850,467 GPS fixes and 6,790,681 tickets from 20 routes in Niterói, the conventional circular order parameter has a
+fleet-size-dependent baseline. Mapping open-route position to circular phase also makes boundary occupancy part of measured coherence.
+After same-_N_ correction, excess order remains positively associated with a realized load proxy, with a descriptive slope change near 136
+boardings per active bus. No interior susceptibility peak is found, and free-exponent finite-size collapse is not identified. More than half
+of representative bus-hours lie in the outer route deciles, while terminal and interior corrected order have opposite signs. The evidence
+supports a finite-size-sensitive, spatially compositional crossover, not demonstrated city-scale criticality.
 
 ### Links
 

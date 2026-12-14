@@ -19,7 +19,7 @@ nav_order: 1
 
 </div>
 
-Main figures and abstracts: [bus-network synchronization](/projects/netmob-bus-synchronization/) ·
+Main figures: [bus-network synchronization](/projects/netmob-bus-synchronization/) ·
 [group sorting in drug-use networks](/projects/coevolving-drug-use/)
 
 ### Ongoing
@@ -38,7 +38,7 @@ Main figures and abstracts: [bus-network synchronization](/projects/netmob-bus-s
   [Summary](/projects/bscco-weak-link/)
 - **Coherent structures in MHD turbulence.** Three-dimensional magnetohydrodynamic simulations of turbulent systems in C++ on an HPC
   cluster, with a Python algorithm that extracts coherent substructures from 3D density fields. Institute of Astronomy and Astrophysics,
-  Academia Sinica, with Seamus Clarke (2024).
+  Academia Sinica, with Seamus Clarke (2024). [Summary](/projects/mhd-turbulence/)
 
 ## Experimental economics
 
@@ -47,8 +47,9 @@ Main figures and abstracts: [bus-network synchronization](/projects/netmob-bus-s
 - **Polite address and trust.** A cross-site trust-game experiment (NTU Singapore and NTU Taiwan) on whether a formal or informal form of
   address changes trust between strangers. In the pilot (_N_ = 74) the cue raised perceived formality but not perceived respect; I used
   randomisation inference, covariate-adjusted estimators and equivalence tests to set the design of the main study. With Josie I Chen.
+  [Summary](/projects/polite-address-trust/)
 - **Screening AI agents in online experiments.** Visual cognitive-trap items that humans pass but vision-language models tend to fail,
   placed before randomisation in Prolific studies to avoid post-treatment selection. With Josie I Chen.
 
 Course experiments: [free riding under group incentives](/projects/free-rider/) ·
-[reminder tone and effort](/projects/real-effort-nudging/) · [sunk-cost experiment in oTree](/projects/sunk-cost-otree/)
+[reminder tone and effort](/projects/real-effort-nudging/)

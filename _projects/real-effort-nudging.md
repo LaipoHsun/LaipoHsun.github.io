@@ -3,7 +3,7 @@ layout: page
 title: Does the tone of a reminder change effort?
 description: "Short · A pilot real-effort experiment comparing harsh, neutral and warm reminders, from Qualtrics to Stata and Python."
 img: assets/img/projects/real-effort/manipulation.png
-importance: 2
+importance: 3
 category: experimental economics
 github: https://github.com/LaipoHsun/Real-Effort-Game-Analysis
 ---
