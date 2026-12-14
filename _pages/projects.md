@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Research projects and selected course and side projects. Code for each is on GitHub.
+description: "Grouped by field. Paper = main figure and abstract; Interactive = a website you can try; Write-up = the full study on one page; Short = what I did and the key figures."
 nav: true
 nav_order: 2
-display_categories: [research, side projects]
+display_categories: [network, physics, experimental economics]
 horizontal: false
 ---
 

@@ -6,8 +6,7 @@ subtitle: B.S. Physics & B.A. Economics, <a href='https://www.ntu.edu.tw/english
 
 profile:
   align: right
-  # Put your photo at assets/img/prof_pic.jpg and uncomment the line below.
-  # image: prof_pic.jpg
+  image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Department of Physics &amp; Department of Economics</p>
