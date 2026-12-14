@@ -4,7 +4,7 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 6
-description: Last updated December 2026.
+description: Last updated December 14, 2026.
 ---
 
 <p>
