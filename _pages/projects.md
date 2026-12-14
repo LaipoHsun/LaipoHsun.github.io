@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: "Grouped by field. Paper = main figure and abstract; Interactive = a website you can try; Write-up = the full study on one page; Short = what I did and the key figures."
+description: "Course and lab projects. Write-up = the full study on one page, with the report to read; Short = what I did and the key figures."
 nav: true
-nav_order: 2
-display_categories: [network, physics, experimental economics]
+nav_order: 3
+display_categories: [physics, experimental economics]
 horizontal: false
 ---
 

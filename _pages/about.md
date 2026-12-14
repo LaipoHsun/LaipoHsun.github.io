@@ -22,7 +22,9 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: false
+  enabled: true
+  scrollable: true
+  limit: 3
 ---
 
 I am an undergraduate double-majoring in **Physics** and **Economics** at National Taiwan University. My research sits where the two meet:
@@ -35,5 +37,5 @@ with Hsuan-Wei Lee at Lehigh University's College of Health, and in the Behavior
 Before that I worked on superconducting 2D materials at the Institute of Atomic and Molecular Sciences and on 3D MHD turbulence simulations
 at the Institute of Astronomy and Astrophysics, both at Academia Sinica.
 
-You can find my [research](/research/), selected [projects](/projects/), my code on [GitHub](https://github.com/LaipoHsun),
-and my [CV](/cv/) on this site. I am always happy to talk about networks, physics and economics, so feel free to email me.
+On this site you can find my [research](/research/) papers, the interactive [network maps](/network-online-map/) I have built,
+course and lab [projects](/projects/), a few [blog](/blog/) posts, my code on [GitHub](https://github.com/LaipoHsun) and my [CV](/cv/). I am always happy to talk about networks, physics and economics, so feel free to email me.

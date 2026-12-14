@@ -3,7 +3,7 @@ layout: page
 title: Coherent structures in MHD turbulence
 description: "Short · 3D magnetohydrodynamic simulations on an HPC cluster, with a Python tool that finds coherent structures in density fields."
 img: assets/img/projects/mhd/density.jpg
-importance: 3
+importance: 2
 category: physics
 ---
 

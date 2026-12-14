@@ -11,12 +11,13 @@ toc:
 ---
 
 <p>
-  <a class="btn btn-sm z-depth-0" role="button" href="https://github.com/LaipoHsun/Self-Organised-Criticality/blob/main/Self%20Organized%20Criticality%20Analysis.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Full report (PDF)</a>
+  <a class="btn btn-sm z-depth-0" role="button" href="{{ '/assets/pdf/projects/soc_term_paper.pdf' | relative_url }}" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Read the report (PDF)</a>
   <a class="btn btn-sm z-depth-0" role="button" href="https://github.com/LaipoHsun/Self-Organised-Criticality" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
 </p>
 
-Final project for the graduate course _Introduction to Nonlinear Dynamics_ (NTU, A+), with Pin-Ruei Huang. I wrote the sandpile, the
-production-network economy and the Bak–Sneppen model, and all of the figures on this page.
+Term paper for the graduate course _Introduction to Nonlinear Dynamics_ (NTU, A+), written with Pin-Ruei Huang. I wrote the sections on
+the BTW sandpile and the production-network economy and the supplementary Bak–Sneppen model, including all of the figures on this page;
+Pin-Ruei wrote the background on power laws and the section on the Manna model. The full paper is at the bottom of this page.
 
 ## Why power laws?
 
@@ -105,3 +106,9 @@ Exponents come from straight-line fits on log-binned histograms over a hand-chos
 maximum-likelihood estimates, and with two decades of scaling they support "consistent with a power law" rather than a precise exponent.
 
 **Tools:** Python, NumPy, Matplotlib, Jupyter.
+
+## Read the paper
+
+<object data="{{ '/assets/pdf/projects/soc_term_paper.pdf' | relative_url }}" type="application/pdf" width="100%" style="height: 85vh; border: 1px solid var(--global-divider-color);">
+  <p>Your browser cannot display the PDF here. <a href="{{ '/assets/pdf/projects/soc_term_paper.pdf' | relative_url }}">Download the paper</a> instead.</p>
+</object>

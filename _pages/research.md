@@ -2,54 +2,55 @@
 layout: page
 permalink: /research/
 title: research
-description: Papers and ongoing work, grouped by field. Course and side projects are on the projects page.
+description: Publications, working papers and work in progress. Click PDF to read a paper.
 nav: true
 nav_order: 1
 ---
 
-<!-- _pages/research.md -->
+<!-- _pages/research.md: the entries live in _data/research.yml -->
 
-## Network science & computational social science
+<style>
+  .rs-entry { display: flex; gap: 1.5rem; align-items: flex-start; padding: 1.25rem 0; border-bottom: 1px solid var(--global-divider-color); }
+  .rs-entry:last-child { border-bottom: none; }
+  .rs-fig { flex: 0 0 36%; max-width: 36%; }
+  .rs-fig img { width: 100%; border-radius: 4px; background: #fff; }
+  .rs-body { flex: 1; min-width: 0; }
+  .rs-title { font-weight: 600; font-size: 1.05rem; line-height: 1.35; margin-bottom: 0.3rem; }
+  .rs-meta { font-size: 0.9rem; margin-bottom: 0.15rem; }
+  .rs-venue { font-size: 0.9rem; font-style: italic; opacity: 0.8; margin-bottom: 0.5rem; }
+  .rs-links a { margin: 0 0.4rem 0.4rem 0; }
+  .rs-abstract { font-size: 0.9rem; text-align: justify; margin-top: 0.4rem; }
+  @media (max-width: 768px) { .rs-entry { flex-direction: column; } .rs-fig { max-width: 100%; flex-basis: auto; } }
+</style>
 
-### Papers
+{% for group in site.data.research %}
 
-<div class="publications">
+<h2 id="{{ group.section | slugify }}">{{ group.section }}</h2>
 
-{% bibliography %}
-
+<div class="rs-list">
+{% for p in group.papers %}
+  <div class="rs-entry">
+    {% if p.image %}
+    <div class="rs-fig">
+      <a href="{{ p.image | relative_url }}" target="_blank" rel="noopener"><img src="{{ p.image | relative_url }}" alt="{{ p.title | strip_html }}" loading="lazy"></a>
+    </div>
+    {% endif %}
+    <div class="rs-body">
+      <div class="rs-title">{{ p.title }}</div>
+      <div class="rs-meta">{{ p.authors }}</div>
+      {% if p.venue %}<div class="rs-venue">{{ p.venue }}</div>{% endif %}
+      {% if p.links %}
+      <div class="rs-links">
+        {% for l in p.links %}
+        {% if l.url contains '://' %}{% assign href = l.url %}{% else %}{% assign href = l.url | relative_url %}{% endif %}
+        <a class="btn btn-sm z-depth-0" role="button" href="{{ href }}" target="_blank" rel="noopener"><i class="{{ l.icon }}"></i> {{ l.label }}</a>
+        {% endfor %}
+      </div>
+      {% endif %}
+      {% if p.abstract %}<div class="rs-abstract"><strong>Abstract.</strong> {{ p.abstract | markdownify | remove: '<p>' | remove: '</p>' }}</div>{% endif %}
+    </div>
+  </div>
+{% endfor %}
 </div>
 
-Main figures: [bus-network synchronization](/projects/netmob-bus-synchronization/) ·
-[group sorting in drug-use networks](/projects/coevolving-drug-use/)
-
-### Ongoing
-
-- **Weighting a non-probability online panel.** PAPP-BART weights for a 17-wave online panel (14,870 members), benchmarked against TEDS 2025;
-  party-ID error falls from 17.16 to 6.59 percentage points. With Chih-Sheng Hsieh. [Write-up](/projects/survey-weighting/)
-- **Collaboration networks of Taiwan's economists.** 520 economists at 27 institutions linked to 5,375 NSTC grants and 12,683 publications
-  (2015–2026), with co-authorship and co-grant networks and an interactive map. With Chih-Sheng Hsieh.
-  [Interactive map](/projects/taiwan-economics-collaboration/)
-
-## Physics
-
-- **Dynamical crossover at T\* ≃ 0.55 T<sub>BKT</sub> in an hBN-encapsulated Bi<sub>2</sub>Sr<sub>2</sub>CaCu<sub>2</sub>O<sub>8+δ</sub>
-  weak link, consistent with self-heating-limited switching.** P.-H. Lai and W.-H. Wang. Manuscript, 2026.
-  [PDF](https://github.com/LaipoHsun/BSCCO-superconducting-2D-material-analysis-/blob/main/main.pdf) ·
-  [Summary](/projects/bscco-weak-link/)
-- **Coherent structures in MHD turbulence.** Three-dimensional magnetohydrodynamic simulations of turbulent systems in C++ on an HPC
-  cluster, with a Python algorithm that extracts coherent substructures from 3D density fields. Institute of Astronomy and Astrophysics,
-  Academia Sinica, with Seamus Clarke (2024). [Summary](/projects/mhd-turbulence/)
-
-## Experimental economics
-
-### Ongoing
-
-- **Polite address and trust.** A cross-site trust-game experiment (NTU Singapore and NTU Taiwan) on whether a formal or informal form of
-  address changes trust between strangers. In the pilot (_N_ = 74) the cue raised perceived formality but not perceived respect; I used
-  randomisation inference, covariate-adjusted estimators and equivalence tests to set the design of the main study. With Josie I Chen.
-  [Summary](/projects/polite-address-trust/)
-- **Screening AI agents in online experiments.** Visual cognitive-trap items that humans pass but vision-language models tend to fail,
-  placed before randomisation in Prolific studies to avoid post-treatment selection. With Josie I Chen.
-
-Course experiments: [free riding under group incentives](/projects/free-rider/) ·
-[reminder tone and effort](/projects/real-effort-nudging/)
+{% endfor %}

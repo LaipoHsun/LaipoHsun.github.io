@@ -3,7 +3,7 @@ layout: page
 title: Polite address and trust
 description: "Short · A cross-site trust-game pilot (N = 74): a formal form of address feels more formal, but not more respectful."
 img: assets/img/projects/courteous/effects.png
-importance: 2
+importance: 1
 category: experimental economics
 ---
 
