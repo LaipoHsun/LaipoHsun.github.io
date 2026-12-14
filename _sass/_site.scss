@@ -157,10 +157,6 @@ b {
   color: var(--ink);
 }
 
-p,
-li {
-  max-width: 72ch;
-}
 
 ::selection {
   background: var(--line-physics);
@@ -370,7 +366,7 @@ header .post-title {
   font-size: 1.125rem;
   line-height: 1.5;
   color: var(--muted);
-  max-width: 60ch;
+  max-width: 90ch;
   margin-bottom: 2rem;
 }
 
