@@ -2,7 +2,7 @@
 layout: page
 permalink: /research/
 title: research
-description: Papers and ongoing work, grouped by field. Course and side projects are on the <a href="/projects/">projects</a> page.
+description: Papers and ongoing work, grouped by field. Course and side projects are on the projects page.
 nav: true
 nav_order: 1
 ---
