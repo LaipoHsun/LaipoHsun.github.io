@@ -1,4 +1,6 @@
 ---
+code: P2
+line: physics
 layout: page
 title: Self-organised criticality
 description: "Write-up: the same threshold dynamics simulated as sandpile avalanches, production-network cascades and Bak–Sneppen evolution."

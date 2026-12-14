@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Teaching assistant for **Introduction to Microeconomics** at the NTU Department of Economics (Fall 2026).
+Teaching assistant for **Microeconomics** at the NTU Department of Economics (Fall 2026).

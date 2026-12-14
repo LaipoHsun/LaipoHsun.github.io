@@ -1,4 +1,6 @@
 ---
+code: E2
+line: economics
 layout: page
 title: Polite address and trust
 description: "Short: in a cross-site trust-game pilot (N = 74), a formal form of address read as more formal but not as more respectful."

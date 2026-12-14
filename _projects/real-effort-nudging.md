@@ -1,4 +1,6 @@
 ---
+code: E3
+line: economics
 layout: page
 title: Does the tone of a reminder change effort?
 description: "Short: a pilot real-effort experiment (N = 92) comparing harsh, neutral and warm reminders."

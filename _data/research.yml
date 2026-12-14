@@ -5,7 +5,9 @@
 
 - section: Publications
   papers:
-    - title: "Finite-size-corrected synchronization in a city-scale bus network: crossover, not criticality"
+    - code: N1
+      line: network
+      title: "Finite-size-corrected synchronization in a city-scale bus network: crossover, not criticality"
       authors: "<strong>Po-Hsun Lai</strong>"
       venue: "NetMob 2026 Data Challenge, accepted (October 2026). Originally selected for an oral presentation."
       image: assets/img/projects/netmob/main.png
@@ -19,14 +21,18 @@
         route deciles, while terminal and interior corrected order have opposite signs. The evidence supports a
         finite-size-sensitive, spatially compositional crossover, not demonstrated city-scale criticality.
 
-    - title: "Group sorting and higher-order pressure in a coevolving two-layer model of drug use"
+    - code: N2
+      line: network
+      title: "Group sorting and higher-order pressure in a coevolving two-layer model of drug use"
       authors: "<strong>Po-Hsun Lai</strong> and Hsuan-Wei Lee"
       venue: "Manuscript under submission."
       image: assets/img/projects/coevolving/main.png
 
 - section: Working Papers
   papers:
-    - title: >-
+    - code: P1
+      line: physics
+      title: >-
         Dynamical crossover at $T^* \simeq 0.55\,T_{\mathrm{BKT}}$ in an hBN-encapsulated $\mathrm{Bi_2Sr_2CaCu_2O_{8+\delta}}$
         weak link, consistent with self-heating-limited switching
       authors: "<strong>Po-Hsun Lai</strong> and Wei-Hua Wang"
@@ -56,7 +62,9 @@
         analysis—concordance of independently constructed observables, each audited against the analysis choices behind it—as a
         protocol for the single-device limit common to air-sensitive two-dimensional superconductors.
 
-    - title: "Free rider behavior in group working"
+    - code: E1
+      line: economics
+      title: "Free rider behavior in group working"
       authors: "<strong>Po-Hsun Lai</strong>, Sheng-Yen Huang, Yu-Chieh Li, Hui-Yu Huang, Chuan-Chi Hsu and Hung-Yi Tsai"
       venue: "Working paper, 2026. Course project, Introduction to Experimental Economics, National Taiwan University."
       image: assets/img/projects/free-rider/group_comparison.png
@@ -75,7 +83,9 @@
         teammates, and the real-effort task directs attention to execution rather than strategy. A repeated game with feedback
         between rounds is the natural next step.
 
-    - title: "Weighting a non-probability online panel with PAPP-BART"
+    - code: N3
+      line: network
+      title: "Weighting a non-probability online panel with PAPP-BART"
       authors: "<strong>Po-Hsun Lai</strong>"
       venue: "Working paper, October 2026. Social Network Study Lab, National Taiwan University (with Chih-Sheng Hsieh)."
       image: assets/img/projects/survey-weighting/fig01_factorial.png
@@ -94,7 +104,9 @@
 
 - section: Work in Progress
   papers:
-    - title: "Collaboration networks of Taiwan's economists"
+    - code: N4
+      line: network
+      title: "Collaboration networks of Taiwan's economists"
       authors: "<strong>Po-Hsun Lai</strong>, with Chih-Sheng Hsieh"
       venue: "Social Network Study Lab, National Taiwan University. Ongoing."
       image: assets/img/projects/taiwan-econ/network.png

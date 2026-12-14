@@ -32,5 +32,5 @@
 @use "teachings";
 @use "typograms";
 
-// Site restyle (Hallmark almanac). Loaded last so it overrides the theme.
-@use "hallmark";
+// Site world (transit line map). Loaded last so it overrides the theme.
+@use "site";

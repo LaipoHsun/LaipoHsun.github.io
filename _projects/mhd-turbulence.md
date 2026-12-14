@@ -1,4 +1,6 @@
 ---
+code: P3
+line: physics
 layout: page
 title: Coherent structures in MHD turbulence
 description: "Short: 3D magnetohydrodynamic simulations on an HPC cluster and a Python tool that extracts coherent structures from density fields."

@@ -2,64 +2,35 @@
 layout: page
 title: projects
 permalink: /projects/
-description: "Course and lab projects. Write-up = the full study on one page, with the report to read; Short = what I did and the key figures."
+description: "Course and lab projects, grouped by line. Write-up: the full study on one page, with the report to read. Short: what I did and the key figures."
 nav: true
 nav_order: 3
 display_categories: [physics, experimental economics]
-horizontal: false
 ---
 
-<!-- pages/projects.md -->
+<!-- _pages/projects.md: cards are built here so each can carry its station code -->
+
+{% assign line_names = "physics:Physics line|experimental economics:Experimental economics line" | split: "|" %}
+
 <div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
+{% for category in page.display_categories %}
+  {% assign projects_in = site.projects | where: "category", category | sort: "importance" %}
+  {% assign first = projects_in | first %}
+  <h2 id="{{ category | slugify }}" class="section-sign">
+    <span class="station line-{{ first.line }}">{% if first.line == "physics" %}P{% else %}E{% endif %}</span>
+    {% for pair in line_names %}{% assign kv = pair | split: ":" %}{% if kv[0] == category %}{{ kv[1] }}{% endif %}{% endfor %}
+  </h2>
+  <div class="pj-grid">
+  {% for project in projects_in %}
+    <a class="pj-card line-{{ project.line }}" href="{{ project.url | relative_url }}">
+      <span class="pj-band"><span class="station station-on-band">{{ project.code }}</span></span>
+      {% if project.img %}<img class="pj-img" src="{{ project.img | relative_url }}" alt="" loading="lazy">{% endif %}
+      <span class="pj-text">
+        <span class="pj-title">{{ project.title }}</span>
+        <span class="pj-desc">{{ project.description }}</span>
+      </span>
+    </a>
   {% endfor %}
-
-{% else %}
-
-<!-- Display projects without categories -->
-
-{% assign sorted_projects = site.projects | sort: "importance" %}
-
-  <!-- Generate cards for each project -->
-
-{% if page.horizontal %}
-
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
   </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
+{% endfor %}
 </div>

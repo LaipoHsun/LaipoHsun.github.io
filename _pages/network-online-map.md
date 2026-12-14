@@ -2,14 +2,14 @@
 layout: page
 permalink: /network-online-map/
 title: network online map
-description: Interactive websites that run in the browser. Their interfaces are in Traditional Chinese.
+description: The orange line. Interactive websites that run in the browser; their interfaces are in Traditional Chinese.
 nav: true
 nav_order: 2
 ---
 
 <div class="map-entry" markdown="1">
 
-## Taiwan economics collaboration map
+<h2 class="section-sign" id="taiwan-economics-collaboration-map"><span class="station line-maps">O1</span> Taiwan economics collaboration map</h2>
 
 <p class="action-row">
   <a class="btn btn-primary" role="button" href="https://laipohsun.github.io/taiwan-economics-collaboration/output/html/collaboration_map.html" target="_blank" rel="noopener"><i class="fa-solid fa-play"></i> Open the map</a>
@@ -32,7 +32,7 @@ institution or county.
 
 <div class="map-entry" markdown="1">
 
-## NTU transfers, double majors and minors
+<h2 class="section-sign" id="ntu-transfers-double-majors-and-minors"><span class="station line-maps">O2</span> NTU transfers, double majors and minors</h2>
 
 <p class="action-row">
   <a class="btn btn-primary" role="button" href="https://laipohsun.github.io/Directed-Network-Graph-Double-Majors-Minors-and-Transfers-at-NTU/" target="_blank" rel="noopener"><i class="fa-solid fa-play"></i> Open the page</a>
@@ -54,7 +54,7 @@ students apply. Click a path to read each application's year, outcome, GPA, rela
 
 <div class="map-entry" markdown="1">
 
-## Network Online Lab
+<h2 class="section-sign" id="network-online-lab"><span class="station line-maps">O3</span> Network Online Lab</h2>
 
 <p class="action-row">
   <a class="btn btn-primary" role="button" href="https://laipohsun.github.io/Network_Online_Lab/" target="_blank" rel="noopener"><i class="fa-solid fa-play"></i> Open the lab</a>
