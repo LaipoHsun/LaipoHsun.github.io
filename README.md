@@ -19,3 +19,13 @@ and served at <https://laipohsun.github.io>.
 
 Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to the `gh-pages` branch.
 The template's own documentation is in `docs/`.
+
+## Adding a course paper to Projects
+
+1. Copy `templates/paper-project.md` to `_projects/<short-name>.md` and fill in the front matter (the lines between the two `---`).
+   `code`, `line` and `category` decide which line and station it joins; `github` adds the Code button and the GitHub icon on its card.
+2. Put the paper at `assets/pdf/projects/<short-name>.pdf` and the main figure at `assets/img/projects/<short-name>/main.png`.
+3. Add the repository to `_data/repositories.yml` under `github_repos` (for example `- LaipoHsun/<repo-name>`).
+4. Commit and push. The Applied microeconomics line appears on the projects page as soon as its first project exists.
+
+Research papers (publications, working papers, work in progress) live in `_data/research.yml` instead.

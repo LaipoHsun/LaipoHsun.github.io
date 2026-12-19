@@ -1,0 +1,39 @@
+{%- comment -%}
+  Paper-style project page, built entirely from the page's front matter.
+  Used by _projects/*.md files that set `kind: paper`. See templates/paper-project.md.
+  Fields: authors, venue, pdf, pdf_label, extra_links [{label, url, icon}], github,
+          img, figure_caption, abstract.
+{%- endcomment -%}
+
+<div class="paper-project line-{{ page.line }}">
+  <div class="paper-head">
+    <span class="station line-{{ page.line }}">{{ page.code }}</span>
+    <div>
+      {% if page.authors %}<p class="paper-authors">{{ page.authors }}</p>{% endif %}
+      {% if page.venue %}<p class="paper-venue">{{ page.venue }}</p>{% endif %}
+    </div>
+  </div>
+
+  <p class="action-row">
+    {% if page.pdf %}
+      <a class="btn btn-primary" role="button" href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> {{ page.pdf_label | default: "PDF" }}</a>
+    {% endif %}
+    {% for l in page.extra_links %}
+      {% if l.url contains '://' %}{% assign href = l.url %}{% else %}{% assign href = l.url | relative_url %}{% endif %}
+      <a class="btn" role="button" href="{{ href }}" target="_blank" rel="noopener"><i class="{{ l.icon | default: 'fa-solid fa-link' }}"></i> {{ l.label }}</a>
+    {% endfor %}
+    {% if page.github %}
+      <a class="btn" role="button" href="{{ page.github }}" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+    {% endif %}
+  </p>
+
+  {% if page.img %}
+    <a class="paper-fig" href="{{ page.img | relative_url }}" target="_blank" rel="noopener"><img src="{{ page.img | relative_url }}" alt="Main figure of {{ page.title }}"></a>
+    {% if page.figure_caption %}<p class="caption">{{ page.figure_caption }}</p>{% endif %}
+  {% endif %}
+
+  {% if page.abstract %}
+    <h2 class="paper-section">Abstract</h2>
+    <div class="paper-abstract">{{ page.abstract }}</div>
+  {% endif %}
+</div>

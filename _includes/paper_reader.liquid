@@ -1,0 +1,7 @@
+{%- comment -%} Embedded full-text reader for paper-style projects. Uses page.pdf. {%- endcomment -%}
+{% if page.pdf %}
+<h2 class="paper-section">Read the paper</h2>
+<object class="pdf-reader" data="{{ page.pdf | relative_url }}" type="application/pdf" width="100%">
+  <p>Your browser cannot display the PDF here. <a href="{{ page.pdf | relative_url }}">Download the paper</a> instead.</p>
+</object>
+{% endif %}

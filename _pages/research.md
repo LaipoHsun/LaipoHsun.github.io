@@ -2,7 +2,7 @@
 layout: page
 permalink: /research/
 title: research
-description: Publications, working papers and work in progress. Each paper is a station on its field's line; open the abstract or the PDF.
+description: Publications, working papers and work in progress. Each paper is a station on its field's line; open the abstract or the PDF. Course papers are on the projects page.
 nav: true
 nav_order: 1
 ---
@@ -11,8 +11,7 @@ nav_order: 1
 
 <ul class="line-legend" aria-label="Research lines">
   <li><span class="station line-network">N</span> Network science</li>
-  <li><span class="station line-physics">P</span> Physics</li>
-  <li><span class="station line-economics">E</span> Experimental economics</li>
+  <li><span class="station line-applied">A</span> Applied microeconomics</li>
 </ul>
 
 {% for group in site.data.research %}
