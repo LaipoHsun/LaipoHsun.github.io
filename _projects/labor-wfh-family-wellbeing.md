@@ -83,12 +83,14 @@ The survey records whether people work at their residence, not how often or unde
 
 ## Author contributions
 
-This is a four-author group project, with authors listed alphabetically.
+This is a four-author group project, with authors listed alphabetically. All four of us discussed the research design and the results together.
 
-- **Jiang-Shiang Hu** conceived and framed the research question, coordinated the project, wrote the abstract, introduction and conclusion, and led the discussion of the results.
-- **Po-Hsun Lai** prepared and analysed the data, wrote all the code, chose the empirical strategy (propensity score matching, within-cell matching, individual fixed effects, the difference-in-differences comparison, and the channel and heterogeneity analyses), and wrote the results sections (Sections 4–6).
-- **Seng-Tong Sio** wrote the literature review (Section 2) and the data and measurement section (Section 3).
-- **Kuang-Lin Tung** prepared the appendix and was responsible for writing, revising and editing the manuscript.
+- **Jiang-Shiang Hu** managed the project and wrote the abstract, introduction and conclusion.
+- **Po-Hsun Lai** prepared the data, wrote the code, ran the analysis and wrote up the results (Sections 4–6).
+- **Seng-Tong Sio** wrote the literature review (Section 2) and the data section (Section 3).
+- **Kuang-Lin Tung** prepared the appendix and revised the manuscript.
+
+Jiang-Shiang Hu and Po-Hsun Lai chose the empirical strategy (matching, fixed effects and difference-in-differences) together.
 
 ## 中文摘要
 
@@ -96,6 +98,6 @@ This is a four-author group project, with authors listed alphabetically.
 - **資料與方法**：華人家庭動態資料庫（PSFD）2016–2024 五波資料；以傾向分數配對比較條件相近的人，再以個人固定效果與差異中之差異比較同一個人在家工作前後。
 - **主要結果**：與相近的通勤者相比，在家工作者較快樂、工作滿意度較高；但比較同一個人時，四項幸福感的變化都接近零。較明確的改變是下班後比較不累，同時伴隨通勤時間減少、家務增加與所得下降，女性增加的家務又比男性多。
 - **社會意涵**：橫斷面上的幸福感差距主要反映選擇效果，以此推估彈性工作的效益可能過於樂觀；彈性工作的好處較具體也較有限，同時帶有所得與家務分工的代價。台灣的在家工作以自營與家庭事業為主，結果不宜直接套用到企業的混合辦公。
-- **分工**：Jiang-Shiang Hu 負責題目構想與統籌、摘要、引言與結論；賴伯熏負責資料處理、程式、實證策略的選擇與結果撰寫（第 4–6 節）；Seng-Tong Sio 負責文獻回顧與資料說明（第 2–3 節）；Kuang-Lin Tung 負責附錄與全文撰寫、修稿。
+- **分工**：本文為四人分組報告，研究設計與結果由全體共同討論。Jiang-Shiang Hu 負責專案統籌，並撰寫摘要、引言與結論；賴伯熏負責資料處理、程式與分析，並撰寫結果（第 4–6 節）；實證策略（配對、固定效果、差異中之差異）由兩人討論後決定；Seng-Tong Sio 撰寫文獻回顧與資料說明（第 2–3 節）；Kuang-Lin Tung 負責附錄與修稿。
 
 {% include paper_reader.liquid %}
