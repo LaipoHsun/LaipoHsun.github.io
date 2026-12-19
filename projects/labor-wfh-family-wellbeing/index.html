@@ -1,0 +1,196 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Flexible Work, Happier Families? | Po-Hsun Lai </title> <meta name="author" content="Po-Hsun Lai"> <meta name="description" content="Paper：在家工作的人比通勤者快樂，但同一個人換成在家工作後，幸福感幾乎沒有改變，較明確的只有下班後比較不累。"> <meta name="keywords" content="network science, complex systems, computational social science, economics, physics"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 1200px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&amp;family=Source+Sans+3:ital,wght@0,400;0,600;1,400&amp;family=Noto+Sans+TC:wght@400;700&amp;family=Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%95%B8%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://laipohsun.github.io/projects/labor-wfh-family-wellbeing/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav sticky-bottom-footer"> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Po-Hsun</span> Lai </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/">research </a> </li> <li class="nav-item "> <a class="nav-link" href="/network-online-map/">network online map </a> </li> <li class="nav-item active"> <a class="nav-link" href="/projects/">projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/blog/">blog </a> </li> <li class="nav-item "> <a class="nav-link" href="/repositories/">repositories </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Flexible Work, Happier Families?</h1> <p class="post-description">Paper：在家工作的人比通勤者快樂，但同一個人換成在家工作後，幸福感幾乎沒有改變，較明確的只有下班後比較不累。</p> </header> <article> <p class="paper-fulltitle">完整標題：Flexible Work, Happier Families? The Effects of Work Flexibility on Family Conflict and Well-Being（彈性工作讓家庭更幸福嗎？工作彈性對家庭衝突與幸福感的影響）</p> <div class="paper-project line-applied"> <div class="paper-head"> <span class="station line-applied">A3</span> <div> <p class="paper-authors">Jiang-Shiang Hu, <strong>Po-Hsun Lai</strong>, Seng-Tong Sio, Kuang-Lin Tung</p> <p class="paper-venue">Term paper, Labor Economics II, Fall 2026</p> </div> </div> <p class="action-row"> <a class="btn btn-primary" role="button" href="/assets/pdf/projects/labor-wfh-family-wellbeing.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> PDF</a> </p> <a class="paper-fig" href="/assets/img/projects/labor-econ/fig2_methods.png" target="_blank" rel="noopener"><img src="/assets/img/projects/labor-econ/fig2_methods.png" alt="Main figure of Flexible Work, Happier Families?"></a> <p class="caption">論文圖 2：四種估計方法下，在家工作與各項結果的關聯（以結果的標準差為單位，線段為 95% 信賴區間）。空心符號比較的是不同的人，實心圓點（個人固定效果）比較的是同一個人在家工作前後。</p> <h2 class="paper-section">Abstract</h2> <div class="paper-abstract">We study how working at one's own residence relates to subjective well-being and work–family conflict in Taiwan, using five waves of the Panel Study of Family Dynamics (2016–2024). In 2024 propensity score comparisons, home workers report greater happiness, higher job satisfaction, and less work-to-family conflict than matched commuters. The job satisfaction gap narrows and loses statistical significance when we match within employment-type groups. With individual fixed effects, estimates for all four measures of well-being are close to zero, and neither conflict index changes significantly. This pattern suggests that stable differences between workers contribute to the gaps observed in the matched comparisons. There is suggestive evidence of less after-work fatigue, and family-life satisfaction rises modestly around first entry into home-based work. Switching to working from home is also associated with shorter commutes, more housework, and lower monthly income.</div> </div> <h2 id="研究簡介">研究簡介</h2> <h3 id="研究問題">研究問題</h3> <p>在聯合國永續發展目標 8（尊嚴勞動與經濟成長）的框架下，工作時間與地點的彈性常被視為改善勞工福祉的方式。台灣近年也新增國定假日，並訂定在事業場所外工作的工時指引。這些政策背後有一個常被當成前提的問題：<strong>在家工作，真的會讓人過得比較好嗎？</strong></p> <p>國外的證據並不一致。單一公司的實驗發現工作或生活滿意度提高，觀察性研究（包括疫情期間的遠距工作）看到的變化則較小，也較不穩定。台灣關於工作與家庭衝突的研究，多半以單一時點的樣本討論工時與性別角色，還沒有追蹤同一批勞工、看他們開始或停止在家工作時發生什麼變化的研究。</p> <p>我們想分開兩種解釋：在家工作的人比較快樂，是因為<strong>在家工作本身</strong>帶來好處，還是因為<strong>本來就比較快樂、或從事某類工作的人</strong>比較容易在家工作。</p> <h3 id="資料與方法">資料與方法</h3> <ul> <li> <strong>資料</strong>：華人家庭動態資料庫（PSFD）2016、2018、2020、2022、2024 五波。我們把「在自己的住處工作」定義為在家工作，因此包含受僱者、自營作業者與家庭工作者。2024 年的 4,346 位勞工中，有 271 人（6.2%）在家工作。</li> <li> <strong>結果變數</strong>：快樂程度、生活品質、工作滿意度與家庭生活滿意度四項主觀幸福感（五波都有）；以及兩個方向的工作家庭衝突：工作干擾家庭、家庭干擾工作（只有 2020 與 2024 年有問）。</li> <li> <strong>比較不同的人</strong>：用 2024 年資料做傾向分數配對，讓每位在家工作者對應一位性別、年齡、教育與居住地區相近的通勤者；再進一步限定在相同受僱類型或相同家庭結構內配對。</li> <li> <strong>比較同一個人</strong>：用個人固定效果模型，比較同一位勞工在家工作與通勤時的差異，排除不隨時間改變的個人特質。約 20,600 筆觀察值、5,260 位勞工，其中 602 人在期間內改變過工作地點。</li> <li> <strong>開始在家工作前後</strong>：以差異中之差異比較 387 位第一次轉為在家工作的人與一直通勤的人，並檢查時間使用、所得與健康等可能管道。</li> </ul> <h3 id="主要發現">主要發現</h3> <p><strong>1. 台灣的在家工作者多半不是受僱者。</strong> 2024 年只有 1.7% 的受僱者在家工作，自營作業者與雇主則有 25.4%，家庭工作者有 21.4%；在家工作者中，超過一半（54.9%）是自營作業者或雇主。這個比例在 2016 到 2024 年間大致穩定在 6% 到 9%，2020 年也沒有上升。</p> <div class="row"> <div class="col-sm mt-3 mt-md-0"> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/projects/labor-econ/fig1_wfh_share-480.webp 480w,/assets/img/projects/labor-econ/fig1_wfh_share-800.webp 800w,/assets/img/projects/labor-econ/fig1_wfh_share-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/projects/labor-econ/fig1_wfh_share.png" class="img-fluid rounded z-depth-1" width="100%" height="auto" title="在家工作比例" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> </div> <div class="caption">論文圖 1：各波調查中在家工作的比例，依受僱類型區分。自營作業者與家庭工作者約有兩到四成在家工作，受僱者始終不到 3%。</div> <p><strong>2. 比較不同的人時，在家工作者確實過得比較好。</strong> 與條件相近的通勤者配對後，在家工作者的快樂程度高 0.352 分（1 到 7 分），工作滿意度高 0.164 分（1 到 4 分），工作干擾家庭的衝突低 0.298 分，其中主要來自「下班後太累，沒力氣做家事」這一項（低 0.443 分）。不過只要限定在相同受僱類型內比較，工作滿意度的差距就降到 0.052，不再顯著。</p> <p><strong>3. 比較同一個人時，幸福感的差距幾乎消失。</strong> 加入個人固定效果後，四項幸福感的估計值都接近零（快樂程度為 −0.001，95% 信賴區間 −0.089 到 0.087），信賴區間的上限低於不同人之間的差距，所以可以排除「在家工作帶來同樣大的效果」。開始在家工作的人，在轉換之前就已經比一直通勤的人稍微快樂、工作滿意度也較高。這顯示前面的差距主要反映的是誰會選擇在家工作。</p> <p><strong>4. 比較明確的好處在家庭這一側。</strong> 「下班後太累」這一項在固定效果下仍有 −0.222 分（10% 水準顯著），保留了不同人之間差距的四分之三；開始在家工作時，家庭生活滿意度也小幅上升 0.068 分。兩種衝突指標則都沒有顯著變化，而且衝突問卷只在兩波調查中出現，估計的精確度有限。</p> <p><strong>5. 在家工作同時帶來得與失。</strong> 轉為在家工作時，每天通勤時間少了 33.5 分鐘，每週家務多了 0.86 小時，月所得約減少 6%。女性轉為在家工作時，家務時間比男性多增加 0.99 小時（10% 水準顯著）。省下的通勤時間可以解釋為何下班後比較不累，但家務增加與所得下降可能抵銷了整體幸福感的改善。</p> <div class="row"> <div class="col-sm mt-3 mt-md-0"> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/projects/labor-econ/table10_channels-480.webp 480w,/assets/img/projects/labor-econ/table10_channels-800.webp 800w,/assets/img/projects/labor-econ/table10_channels-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/projects/labor-econ/table10_channels.png" class="img-fluid rounded z-depth-1" width="100%" height="auto" title="轉為在家工作時的變化" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> </div> <div class="caption">論文表 10：轉為在家工作時，通勤、工時、家務、陪孩子讀書、所得與自評健康的變化。第 (2) 欄為個人固定效果估計，第 (3) 欄為女性相對於男性的差異。括號內為以個人為群集的標準誤。</div> <h3 id="社會意涵">社會意涵</h3> <ul> <li> <strong>「在家工作的人比較快樂」不等於「在家工作讓人比較快樂」。</strong> 橫斷面資料裡的幸福感差距，大多來自選擇在家工作的人原本就不同。如果政策以這類差距作為推動彈性工作的依據，可能高估它對整體幸福感的作用。</li> <li> <strong>可以期待的好處比較具體，也比較有限。</strong> 我們看到最一致的改變是下班後比較不累，這和每天少掉約半小時通勤相符。對勞工而言，彈性地點的價值或許主要在於把通勤時間還給生活，而不是全面提高對人生或工作的評價。</li> <li> <strong>彈性不是免費的。</strong> 轉為在家工作常伴隨離開受僱工作、所得下降，以及更多家務；女性增加的家務又比男性多。在推動彈性工作的同時，也需要留意它是否把家務責任進一步推向在家的那一方，特別是女性。</li> <li> <strong>台灣的在家工作以自營與家庭事業為主。</strong> 這些結果描述的是長期、自願在家工作的人，不能直接套用到企業提供的混合辦公。要評估雇主端的遠距工作政策，還需要能區分正式遠距安排與工作頻率的資料。</li> </ul> <h3 id="研究限制">研究限制</h3> <p>調查只記錄是否在住處工作，無法得知在家工作的頻率或是否有正式的遠距安排；樣本中的在家工作者多為自營作業者與家庭工作者；固定效果只能排除不隨時間改變的差異，與轉換同時發生的變化（例如受僱類型改變）仍可能影響估計；工作家庭衝突只在兩波調查中出現，固定效果估計只依賴 115 位改變工作地點的人，而且這部分樣本以受僱者為主。</p> <h2 id="english-summary">English summary</h2> <p><strong>Question.</strong> Flexible work is often promoted as a way to improve workers’ welfare, and Taiwan has recently issued guidelines on working hours outside the workplace. We ask whether working from home (WFH) actually makes workers better off, or whether people who are already happier, or who hold certain kinds of jobs, are simply more likely to work from home.</p> <p><strong>Data and method.</strong> We use five waves (2016–2024) of Taiwan’s Panel Study of Family Dynamics (PSFD) and define WFH as working at one’s own residence, so the self-employed and family workers are included. In 2024, 271 of 4,346 workers (6.2%) worked from home. We first compare home workers with similar commuters using propensity score matching, then follow the same workers over time with individual fixed effects (about 20,600 worker-years, 602 of 5,260 workers switching work location) and a difference-in-differences comparison of 387 workers who start working from home with workers who always commute.</p> <p><strong>Findings.</strong> Home workers in Taiwan are mostly self-employed: only 1.7% of employees work from home, against 25.4% of the self-employed and employers. Compared with matched commuters, home workers report 0.352 points higher happiness (1–7 scale), 0.164 points higher job satisfaction (1–4) and 0.298 points less work-to-family conflict, but the job satisfaction gap falls to 0.052 and loses significance within employment type. Once each worker is compared with themselves, all four well-being estimates are close to zero (happiness −0.001, 95% CI −0.089 to 0.087), and workers who later switch were already somewhat happier before switching. The clearest remaining effect is less after-work fatigue (−0.222, significant at 10%), along with a modest 0.068-point rise in family-life satisfaction at entry. Switching to WFH goes with 33.5 fewer minutes of daily commuting, 0.86 more hours of weekly housework and about 6% lower monthly income; women’s housework rises by 0.99 hours more than men’s.</p> <p><strong>Why it matters.</strong> The well-being advantage of home workers in cross-sectional data mostly reflects who chooses to work from home, so policies justified by that gap may overstate what flexibility does for overall well-being. The more dependable gain is concrete and limited: time returned from commuting and less fatigue after work. That gain comes with lower earnings and more housework, and the extra housework falls more on women. Because WFH in Taiwan is concentrated among the self-employed and family businesses, these results speak to long-standing home-based work rather than employer-provided hybrid arrangements.</p> <p><strong>Limitations.</strong> The survey records only whether people work at home, not how often or under what formal arrangement; changes that coincide with the switch, such as leaving paid employment, can still affect the estimates; and the conflict questions appear in just two waves, so the conflict results rest on 115 switchers, mostly employees.</p> <h2 class="paper-section">Read the paper</h2> <object class="pdf-reader" data="/assets/pdf/projects/labor-wfh-family-wellbeing.pdf" type="application/pdf" width="100%"> <p>Your browser cannot display the PDF here. <a href="/assets/pdf/projects/labor-wfh-family-wellbeing.pdf">Download the paper</a> instead.</p> </object> </article> </div> </div> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © Copyright 2026 Po-Hsun Lai. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Last updated: December 19, 2026. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "about",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-research",
+          title: "research",
+          description: "Publications, working papers and work in progress. Each paper is a station on its field&#39;s line; open the abstract or the PDF. Course papers are on the projects page.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-network-online-map",
+          title: "network online map",
+          description: "The orange line. Interactive websites that run in the browser; their interfaces are in Traditional Chinese.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/network-online-map/";
+          },
+        },{id: "nav-projects",
+          title: "projects",
+          description: "Course papers and lab projects, grouped by line. Paper: the full paper with its abstract and PDF. Write-up: the whole study on one page. Short: what I did and the key figures.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
+        },{id: "nav-blog",
+          title: "blog",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
+        },{id: "nav-repositories",
+          title: "repositories",
+          description: "My GitHub profile and public repositories.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/repositories/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Last updated December 14, 2026.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "post-homework-in-the-age-of-ai-a-game-theoretic-model-of-effort-and-detection",
+        
+          title: "Homework in the age of AI: a game-theoretic model of effort and detection...",
+        
+        description: "Should a professor use an AI detector, and should students be told? A signalling model of homework, AI use and detection, written with 洪瑜謙 and 薛涵文.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/homework-in-the-age-of-ai/";
+          
+        },
+      },{id: "post-ai-在政府部門及各產業的發展與應用-對人類社會的隱性影響",
+        
+          title: "AI 在政府部門及各產業的發展與應用：對人類社會的隱性影響",
+        
+        description: "一場 AI 應用講座後的心得報告：AI 降低成本、有助保存文化，也帶來工作不安全感、資源與文化的集中，以及對下一代的影響。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2025/ai-hidden-social-impact/";
+          
+        },
+      },{id: "news-received-the-best-summer-research-award-at-the-institute-of-atomic-and-molecular-sciences-academia-sinica-for-my-work-on-superconducting-phase-transitions-in-bscco-weak-links",
+          title: 'Received the Best Summer Research Award at the Institute of Atomic and Molecular...',
+          description: "",
+          section: "News",},{id: "news-received-the-i-sian-excellent-paper-award-at-national-taiwan-university-for-the-best-student-paper-in-the-i-sian-lecture-series",
+          title: 'Received the I Sian Excellent Paper Award at National Taiwan University for the...',
+          description: "",
+          section: "News",},{id: "news-joined-the-social-network-study-lab-at-ntu-as-a-research-assistant-working-on-survey-weighting-for-the-ntu-web-survey-and-a-taiwan-economics-collaboration-database",
+          title: 'Joined the Social Network Study Lab at NTU as a research assistant, working...',
+          description: "",
+          section: "News",},{id: "news-teaching-assistant-for-microeconomics-at-the-ntu-department-of-economics-fall-2026",
+          title: 'Teaching assistant for Microeconomics at the NTU Department of Economics (Fall 2026).',
+          description: "",
+          section: "News",},{id: "news-my-paper-finite-size-corrected-synchronization-in-a-city-scale-bus-network-crossover-not-criticality-was-accepted-to-the-netmob-2026-data-challenge",
+          title: 'My paper Finite-size-corrected synchronization in a city-scale bus network: crossover, not criticality was...',
+          description: "",
+          section: "News",},{id: "news-admitted-to-the-m-a-in-economics-at-national-taiwan-university-ntu-ranked-4th-overall-and-the-m-s-in-social-data-science-at-central-european-university-ceu-with-a-scholarship",
+          title: 'Admitted to the M.A. in Economics at National Taiwan University (NTU) (ranked 4th...',
+          description: "",
+          section: "News",},{id: "projects-dynamical-crossover-in-a-bscco-superconducting-weak-link",
+          title: 'Dynamical crossover in a BSCCO superconducting weak link',
+          description: "Paper: a BKT transition at 86.7 K and a crossover at 45–50 K in one hBN-encapsulated Bi-2212 device. Best Summer Research Award.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/bscco-weak-link/";
+            },},{id: "projects-十二年國教改革與教育代間傳遞",
+          title: '十二年國教改革與教育代間傳遞',
+          description: "Paper：十二年國教改變了高中入學方式，但家庭背景帶來的升學差距在改制前後沒有顯著變化。",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/edu-econ-12-year-reform/";
+            },},{id: "projects-free-riding-under-group-incentives",
+          title: 'Free riding under group incentives',
+          description: "Paper: an online real-effort experiment (N = 201) comparing Best-Shot and Weakest-Link group scoring.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/free-rider/";
+            },},{id: "projects-flexible-work-happier-families",
+          title: 'Flexible Work, Happier Families?',
+          description: "Paper：在家工作的人比通勤者快樂，但同一個人換成在家工作後，幸福感幾乎沒有改變，較明確的只有下班後比較不累。",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/labor-wfh-family-wellbeing/";
+            },},{id: "projects-coherent-structures-in-mhd-turbulence",
+          title: 'Coherent structures in MHD turbulence',
+          description: "Short: 3D magnetohydrodynamic simulations on an HPC cluster and a Python tool that extracts coherent structures from density fields.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/mhd-turbulence/";
+            },},{id: "projects-polite-address-and-trust",
+          title: 'Polite address and trust',
+          description: "Short: in a cross-site trust-game pilot (N = 74), a formal form of address read as more formal but not as more respectful.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/polite-address-trust/";
+            },},{id: "projects-does-the-tone-of-a-reminder-change-effort",
+          title: 'Does the tone of a reminder change effort?',
+          description: "Short: a pilot real-effort experiment (N = 92) comparing harsh, neutral and warm reminders.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/real-effort-nudging/";
+            },},{id: "projects-self-organised-criticality",
+          title: 'Self-organised criticality',
+          description: "Write-up: the same threshold dynamics simulated as sandpile avalanches, production-network cascades and Bak–Sneppen evolution.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/self-organised-criticality/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%73%74%6F%6E%65%39%33%30%38%30%31@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/LaipoHsun", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/Po-Hsun_Lai_CV.pdf", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>
