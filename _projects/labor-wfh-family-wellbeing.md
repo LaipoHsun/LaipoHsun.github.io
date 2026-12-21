@@ -7,22 +7,21 @@ category: applied microeconomics
 importance: 2
 title: "Flexible Work, Happier Families?"
 description: "Paper: home workers in Taiwan are happier than commuters, but the same worker's well-being barely changes after switching to working from home."
-img: assets/img/projects/labor-econ/fig2_methods.png
+img: assets/img/projects/labor-econ/fig3_methods.png
 github: https://github.com/JiangShiangHu/labor_term_paper
 authors: "Jiang-Shiang Hu, <strong>Po-Hsun Lai</strong>, Seng-Tong Sio, Kuang-Lin Tung"
 venue: "Term paper, Labor Economics II, Fall 2026"
 pdf: /assets/pdf/projects/labor-wfh-family-wellbeing.pdf
-figure_caption: "Figure 2 of the paper: the estimated association between working from home and each outcome under four methods, in standard deviations of the outcome with 95% confidence intervals. Hollow markers compare different workers; the solid dots (individual fixed effects) compare the same worker over time."
+figure_caption: "Figure 3 of the paper: the estimated association between working from home and each outcome under four methods, in standard deviations of the outcome with 95% confidence intervals. Hollow markers compare different workers; the solid dots (individual fixed effects) compare the same worker over time."
 abstract: >-
-  We study how working at one's own residence relates to subjective well-being and work–family conflict in Taiwan,
-  using five waves of the Panel Study of Family Dynamics (2016–2024). In 2024 propensity score comparisons, home
-  workers report greater happiness, higher job satisfaction, and less work-to-family conflict than matched
-  commuters. The job satisfaction gap narrows and loses statistical significance when we match within
-  employment-type groups. With individual fixed effects, estimates for all four measures of well-being are close to
-  zero, and neither conflict index changes significantly. This pattern suggests that stable differences between
-  workers contribute to the gaps observed in the matched comparisons. There is suggestive evidence of less
-  after-work fatigue, and family-life satisfaction rises modestly around first entry into home-based work. Switching
-  to working from home is also associated with shorter commutes, more housework, and lower monthly income.
+  We study how working at one's own residence relates to work–family conflict and subjective well-being in Taiwan.
+  Using five waves of the Panel Study of Family Dynamics (2016–2024), we find some suggestive evidence that working
+  from home does reduce work–family conflicts and increase subjective well-being causally. With propensity score
+  comparisons, home workers report greater happiness, higher job satisfaction, and less work-to-family conflict than
+  matched commuters. With individual fixed effects, estimates for all four measures of well-being are close to zero,
+  and neither conflict index changes significantly. However, using a difference-in-difference design, we do find the
+  first entry of working from home do decrease the fatigue of work and increase the family-life satisfaction. We
+  discuss the mechanisms, the heterogeneous effect, and the limitations in our paper.
 ---
 
 <p class="paper-fulltitle">Full title: Flexible Work, Happier Families? The Effects of Work Flexibility on Family Conflict and Well-Being</p>
@@ -57,9 +56,16 @@ We ask a narrower question: when Taiwanese workers report higher well-being whil
 
 **2. Compared with similar commuters, home workers look better off.** Matched home workers report 0.352 points higher happiness (1–7 scale), 0.164 points higher job satisfaction (1–4 scale) and 0.298 points less work-to-family conflict, most of it from being "too tired after work to do family duties" (−0.443). Within the same employment type, however, the job satisfaction gap falls to 0.052 and is no longer significant.
 
-**3. Within the same worker, the well-being gaps disappear.** With individual fixed effects, all four well-being estimates are close to zero (happiness −0.001, 95% CI −0.089 to 0.087). The upper bounds of these intervals lie below the gaps between workers, so an effect as large as those gaps can be ruled out. Workers who later move into WFH were already somewhat happier and more satisfied with their jobs while still commuting, which points to selection.
+**3. Within the same worker, the well-being gaps disappear.** With individual fixed effects, all four well-being estimates are close to zero (happiness −0.001, 95% CI −0.089 to 0.087), and the intervals for happiness, job satisfaction and family-life satisfaction have upper bounds below the gaps between workers. Workers who later move into WFH were already somewhat happier and more satisfied with their jobs while still commuting. An event study around entry shows no diverging trend beforehand and no rise in happiness, quality of life or job satisfaction afterwards, which points to selection into home-based work.
 
-**4. The clearest remaining change is on the family side.** Being too tired after work falls by 0.222 points within workers (significant at the 10% level), about three quarters of the gap between workers, and family-life satisfaction rises by 0.068 points at entry. Neither conflict index changes significantly, and the conflict estimates rest on two waves only.
+<div class="row">
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="eager" path="assets/img/projects/labor-econ/fig4_event_study.png" title="Event study around entry into WFH" class="img-fluid rounded z-depth-1" %}
+  </div>
+</div>
+<div class="caption">Figure 4 of the paper: event study around entry into WFH, with individual, year and region fixed effects; the reference period is two years before entry. Bars are 95% confidence intervals. Only family-life satisfaction rises at entry.</div>
+
+**4. The clearest change on entry is on the family side.** Being too tired after work falls by 0.222 points within workers (significant at the 10% level), about three quarters of the gap between workers. Comparing the 32 workers who moved into WFH between 2020 and 2024 with always-commuters, after-work fatigue falls by 0.548 points and the work-to-family and family-to-work conflict indices by 0.431 and 0.225; these entrants reported no less conflict than commuters before switching. Family-life satisfaction rises by 0.068 points at entry (0.089 in the event study). The conflict results rest on two waves and few switchers, so they are suggestive rather than conclusive.
 
 **5. Working from home brings gains and costs together.** Switching to WFH goes with 33.5 fewer minutes of daily commuting, 0.86 more hours of weekly housework and about 6% lower monthly income. For women, housework rises by 0.99 hours more than for men (significant at the 10% level). The shorter commute fits the drop in after-work fatigue; more housework and lower income may offset gains in overall well-being.
 
