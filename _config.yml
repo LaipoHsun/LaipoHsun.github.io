@@ -217,7 +217,6 @@ include: ["_pages"]
 exclude:
   - AGENTS.md
   - templates/
-  - assets/img/projects/courteous/ # figures of the hidden E2 project
   - al-folio-upgrade-report.md
   - bin/
   - CLAUDE.md

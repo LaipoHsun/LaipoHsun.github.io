@@ -1,5 +1,5 @@
 ---
-published: false # hidden for now; delete this line (and the courteous line under exclude in _config.yml) to show it again
+published: false # hidden for now; to show it again, delete this line and move _hidden/courteous back to assets/img/projects/
 code: E2
 line: economics
 layout: page
