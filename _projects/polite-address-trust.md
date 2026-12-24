@@ -1,4 +1,5 @@
 ---
+published: false # hidden for now; delete this line (and the courteous line under exclude in _config.yml) to show it again
 code: E2
 line: economics
 layout: page
