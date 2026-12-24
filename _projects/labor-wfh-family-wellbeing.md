@@ -56,7 +56,7 @@ We ask a narrower question: when Taiwanese workers report higher well-being whil
 
 **2. Compared with similar commuters, home workers look better off.** Matched home workers report 0.352 points higher happiness (1–7 scale), 0.164 points higher job satisfaction (1–4 scale) and 0.298 points less work-to-family conflict, most of it from being "too tired after work to do family duties" (−0.443). Within the same employment type, however, the job satisfaction gap falls to 0.052 and is no longer significant.
 
-**3. Within the same worker, the well-being gaps disappear.** With individual fixed effects, all four well-being estimates are close to zero (happiness −0.001, 95% CI −0.089 to 0.087), and the intervals for happiness, job satisfaction and family-life satisfaction have upper bounds below the gaps between workers. Workers who later move into WFH were already somewhat happier and more satisfied with their jobs while still commuting. An event study around entry shows no diverging trend beforehand and no rise in happiness, quality of life or job satisfaction afterwards, which points to selection into home-based work.
+**3. Within the same worker, the well-being gaps disappear.** With individual fixed effects, all four well-being estimates are close to zero (happiness −0.001, standard error 0.045), and the 95% confidence intervals for happiness, job satisfaction and family-life satisfaction have upper bounds below the gaps between workers. Workers who later move into WFH were already somewhat happier and more satisfied with their jobs while still commuting. An event study around entry shows no diverging trend beforehand and no rise in happiness, quality of life or job satisfaction afterwards, which points to selection into home-based work.
 
 <div class="row">
   <div class="col-sm mt-3 mt-md-0">
@@ -94,7 +94,7 @@ This is a four-author group project, with authors listed alphabetically. All fou
 - **Jiang-Shiang Hu** managed the project and wrote the abstract, introduction and conclusion.
 - **Po-Hsun Lai** prepared the data, wrote the code, ran the analysis and wrote up the results (Sections 4–6).
 - **Seng-Tong Sio** wrote the literature review (Section 2) and the data section (Section 3).
-- **Kuang-Lin Tung** prepared the appendix and revised the manuscript.
+- **Kuang-Lin Tung** prepared the appendix (available in the [GitHub repository](https://github.com/JiangShiangHu/labor_term_paper)) and revised the manuscript.
 
 Jiang-Shiang Hu and Po-Hsun Lai chose the empirical strategy (matching, fixed effects and difference-in-differences) together.
 

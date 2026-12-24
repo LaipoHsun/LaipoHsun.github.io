@@ -11,6 +11,8 @@
       authors: "<strong>Po-Hsun Lai</strong>"
       venue: "NetMob 2026 Data Challenge, accepted (October 2026). Originally selected for an oral presentation."
       image: assets/img/projects/netmob/main.png
+      links:
+        - { label: "Book of Abstracts", url: "https://www.netmob.org/www26/files/NetMob26_Book_of_Abstracts.pdf", icon: "fa-solid fa-book-open" }
       abstract: >-
         Bus bunching motivates a synchronization description, but field measurements must separate collective dynamics from
         properties of the observable. In 13,850,467 GPS fixes and 6,790,681 tickets from 20 routes in Niterói, the conventional
